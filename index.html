@@ -1,215 +1,29 @@
 <!DOCTYPE html>
-<html lang="pt-BR"><head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Garimpo das Ofertas</title>
-<meta name="description" content="As melhores promoções da Amazon, Mercado Livre e Shopee, garimpadas uma a uma. Escolha onde quer receber.">
-<meta name="theme-color" content="#0b141a">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Garimpo das Ofertas">
-<meta property="og:title" content="Garimpo das Ofertas">
-<meta property="og:description" content="As melhores promoções da Amazon, Mercado Livre e Shopee, garimpadas uma a uma. Escolha onde quer receber.">
-<meta property="og:url" content="https://garimpodasofertas.com.br/">
-<meta property="og:image" content="https://garimpodasofertas.com.br/og.png">
-<meta property="og:locale" content="pt_BR">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Garimpo das Ofertas">
-<meta name="twitter:description" content="As melhores promoções da Amazon, Mercado Livre e Shopee, garimpadas uma a uma. Escolha onde quer receber.">
-<meta name="twitter:image" content="https://garimpodasofertas.com.br/og.png">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.92em' font-size='88'%3E%F0%9F%94%A5%3C/text%3E%3C/svg%3E">
-<style>
-:root{--bg:#f6f7f9;--panel:#fff;--panel2:#f0f2f5;--line:#e3e6ea;--txt:#14181d;
---mut:#5d6873;--grn:#25d366;--bub:#005c4b;--amb:#b7791f}
-*{box-sizing:border-box;margin:0;padding:0}
-html{-webkit-text-size-adjust:100%}
-body{font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Ubuntu,sans-serif;
-background:var(--bg);color:var(--txt);
-display:flex;justify-content:center;padding:18px 16px 110px;min-height:100vh}
-.wrap{width:100%;max-width:480px}
-a:focus-visible,summary:focus-visible{outline:3px solid #7cc6ff;outline-offset:2px;border-radius:8px}
-.topbadge{text-align:center}
-.topbadge span{display:inline-block;background:#e8f8ef;border:1px solid #bfe9d0;color:#14753f;
-font-size:12px;font-weight:700;padding:5px 13px;border-radius:20px}
-h1{font-size:25px;line-height:1.22;font-weight:800;margin:14px 0 8px;text-align:center;
-letter-spacing:-.3px}
-.sub{font-size:15px;color:var(--mut);text-align:center;margin:0 6px 16px}
-.proof{text-align:center;font-size:13px;color:#14753f;font-weight:600;margin:16px 4px 0}
-.hub{margin-top:12px;color:#fff;font-size:16px;box-shadow:0 2px 8px rgba(0,0,0,.12)}
-.hub:active{transform:scale(.985)}
-.hub-telegram{background:#229ed9}.hub-youtube{background:#e02020}
-.hub-x{background:#111}.hub-whatsapp{background:#25d366;color:#04170d}
-.hub-site{background:#3b4652}
-.cta{display:flex;align-items:center;justify-content:center;gap:11px;text-decoration:none;
-border-radius:14px;padding:15px 16px;font-weight:800;text-align:center}
-.cta svg{flex:0 0 auto}
-.cta .sub{font-weight:600;opacity:.85;font-size:13px}
-.hero{background:var(--grn);color:#04170d;font-size:17px;
-box-shadow:0 6px 26px rgba(37,211,102,.28)}
-.hero small{display:block;font-size:12.5px;font-weight:700;color:#0b3f24;margin-top:2px}
-.faq details p{color:var(--mut)}
-.bens li{color:var(--txt)}
-.sticky{background:rgba(255,255,255,.94)}
-.hero:active{transform:scale(.985)}
-.ghost{background:#fff;border:1px solid var(--line);color:var(--txt);
-font-size:14.5px;font-weight:700;margin-top:10px;padding:12px 16px}
-.chat{background:var(--panel);border:1px solid var(--line);border-radius:16px;
-overflow:hidden;margin:22px 0 0;box-shadow:0 10px 30px rgba(0,0,0,.35)}
-.chat-head{display:flex;gap:11px;align-items:center;background:var(--panel2);padding:10px 14px}
-.avatar{width:40px;height:40px;border-radius:50%;background:#0a3d2e;display:grid;
-place-items:center;font-size:21px;flex:0 0 auto}
-.chat-head strong{font-size:15px;display:block}
-.chat-head small{display:block;color:var(--mut);font-size:12px}
-.chat-body{padding:14px 12px 8px;background-color:#0b141a;
-background-image:radial-gradient(rgba(255,255,255,.035) 1px,transparent 1.4px);
-background-size:22px 22px}
-.daypill{display:block;width:max-content;margin:0 auto 12px;background:#182229;
-color:#9db2bd;font-size:11px;font-weight:700;padding:4px 11px;border-radius:8px;
-text-transform:uppercase;letter-spacing:.5px}
-.feed{list-style:none}
-.msg{background:var(--bub);border-radius:12px 12px 4px 12px;padding:10px 12px 7px;
-margin:0 0 10px auto;max-width:88%;box-shadow:0 1px 1px rgba(0,0,0,.35)}
-.store{font-size:10.5px;font-weight:800;letter-spacing:.4px;
-padding:2px 8px;border-radius:6px;display:inline-block}
-.st-amazon{background:#ff9900;color:#221302}
-.st-meli{background:#ffe600;color:#242105}
-.st-shopee{background:#ff6a45;color:#2b0d04}
-.prod{font-size:14.5px;font-weight:600;margin:7px 0 4px;line-height:1.35}
-.price{display:flex;align-items:baseline;flex-wrap:wrap;gap:7px}
-.price s{color:#b8d0c9;font-size:13px}
-.price b{font-size:19px;font-weight:800;letter-spacing:-.3px}
-.off{background:#ffd34d;color:#231a02;font-weight:800;font-size:11.5px;
-padding:2px 7px;border-radius:6px;font-style:normal}
-.meta{display:flex;justify-content:flex-end;gap:5px;align-items:center;font-size:11px;
-color:#a9d8cb;margin-top:3px}
-.ck{color:#53bdeb;letter-spacing:-2px;font-size:12px}
-.chat-note{font-size:12px;color:#8fa1ab;padding:2px 10px 10px;text-align:center}
-.timerbox{text-align:center;margin:20px 0 4px;padding:14px 12px;border:1px solid #332a10;
-background:#151107;border-radius:14px}
-.tl{font-size:13px;font-weight:700;color:var(--amb);display:block}
-.clock{font-size:31px;font-weight:800;color:var(--amb);font-variant-numeric:tabular-nums;
-letter-spacing:1.5px;margin:2px 0;display:block}
-.ts{font-size:12.5px;color:var(--mut);display:block}
-.bens{margin:22px 0 0}
-.bens ul{list-style:none}
-.bens li{display:flex;gap:10px;align-items:flex-start;font-size:14.5px;padding:6px 0;
-color:#14181d;line-height:1.45}
-.bens svg{flex:0 0 auto;margin-top:3px}
-h2{font-size:16.5px;font-weight:800;margin:20px 0 10px}
-.faq details{border:1px solid var(--line);border-radius:12px;background:var(--panel);
-margin-bottom:8px}
-.faq summary{padding:12px 14px;font-weight:700;font-size:14.5px;cursor:pointer;
-list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";font-size:19px;font-weight:700;color:var(--mut);
-transition:transform .2s}
-.faq details[open] summary::after{transform:rotate(45deg)}
-.faq details p{padding:0 14px 13px;color:#5d6873;font-size:14px;line-height:1.55}
-footer{text-align:center;margin-top:26px;border-top:1px solid var(--line);padding-top:14px}
-.soc{color:var(--mut);text-decoration:none;font-size:13px;font-weight:600;
-display:inline-flex;gap:7px;align-items:center;padding:8px 12px;border-radius:10px}
-.soc:hover{color:var(--txt)}
-.soc svg{width:15px;height:15px}
-.disc{font-size:12px;color:#8fa1ab;margin:10px 6px 6px;line-height:1.55}
-.optout{font-size:12px;color:#8fa1ab;margin:10px 6px 6px}
-.optbtn{background:transparent;border:1px solid var(--line);color:var(--mut);
-font-size:12px;font-weight:600;padding:6px 11px;border-radius:9px;cursor:pointer}
-.sticky{position:fixed;left:0;right:0;bottom:0;padding:10px 14px
- calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.94);
-backdrop-filter:blur(8px);border-top:1px solid var(--line);z-index:8}
-.sticky .cta{max-width:480px;margin:0 auto}
-.toast{position:fixed;top:14px;left:50%;transform:translateX(-50%);
-background:#0f231b;border:1px solid #1e4634;color:#c9f3dc;padding:10px 14px;
-border-radius:12px;font-size:13px;box-shadow:0 6px 20px rgba(0,0,0,.45);
-opacity:0;transition:opacity .4s;z-index:9;max-width:92%;text-align:center}
-.toast.show{opacity:1}
-@media (prefers-reduced-motion: reduce){
-  .toast{transition:none}.hero:active{transform:none}}
-</style><meta name="facebook-domain-verification" content="l1bl096prmnj6yoz0bjkbixl7ysqqd"></head><body>
-<div id="toast" class="toast" role="status"></div>
-<main class="wrap">
-  <div class="topbadge"><span>Comunidade gratuita</span></div>
-  <h1>Garimpo das Ofertas</h1>
-  <p class="sub">As melhores promoções da Amazon, Mercado Livre e Shopee, garimpadas uma a uma. Escolha onde quer receber.</p>
-  <a class='cta hero' href='https://chat.whatsapp.com/KBWdEaYU294KPgMiqqzUcG' data-dest='wa_group' data-url='https://chat.whatsapp.com/KBWdEaYU294KPgMiqqzUcG' id='heroCta'><svg viewBox='0 0 24 24' fill='#fff' width='20' height='20'><path d='M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.2 4.79 1.2 5.46 0 9.91-4.45 9.91-9.9C21.95 6.45 17.5 2 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.8-.23-.09-.39-.13-.56.12-.17.25-.64.8-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z'/></svg><span>ENTRAR NO GRUPO DO WHATSAPP<small>Grátis · Sem spam · Sai quando quiser</small></span></a>
-  <a class='cta hub hub-telegram' href='https://t.me/promocoesreviewprodutosonline' data-dest='tg_channel' data-url='https://t.me/promocoesreviewprodutosonline'><svg viewBox='0 0 24 24' fill='#fff' width='20' height='20'><path d='M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z'/></svg><span>CANAL NO TELEGRAM</span></a>
-<a class='cta hub hub-x' href='https://x.com/reviewProdutosO' data-dest='x' data-url='https://x.com/reviewProdutosO'><svg viewBox='0 0 24 24' fill='#fff' width='17' height='17'><path d='M18.9 1.15h3.68l-8.04 9.19L24 22.85h-7.41l-5.8-7.58-6.64 7.58H.46l8.6-9.83L0 1.15h7.6l5.24 6.93 6.06-6.93zm-1.29 19.5h2.04L6.49 3.24H4.3L17.61 20.65z'/></svg><span>SEGUIR NO X</span></a>
-<a class='cta hub hub-youtube' href='https://www.youtube.com/@ReviewProdutosOnline' data-dest='youtube' data-url='https://www.youtube.com/@ReviewProdutosOnline'><svg viewBox='0 0 24 24' fill='#fff' width='22' height='22'><path d='M23 12s0-3.1-.4-4.6c-.2-.8-.9-1.4-1.7-1.6C19.4 5.4 12 5.4 12 5.4s-7.4 0-8.9.4c-.8.2-1.5.8-1.7 1.6C1 8.9 1 12 1 12s0 3.1.4 4.6c.2.8.9 1.4 1.7 1.6 1.5.4 8.9.4 8.9.4s7.4 0 8.9-.4c.8-.2 1.5-.8 1.7-1.6.4-1.5.4-4.6.4-4.6zM9.75 15.02V8.98L15.5 12l-5.75 3.02z'/></svg><span>INSCREVA-SE NO YOUTUBE</span></a>
-  
-  <p class="proof">Dezenas de ofertas garimpadas todo dia.</p>
-  
-  
-  <section class='bens' aria-label='O que voce recebe'><ul role='list'><li><svg viewBox='0 0 24 24' width='17' height='17' fill='none' stroke='#7fe0ae' stroke-width='3' aria-hidden='true'><path d='M20 6L9 17l-5-5'/></svg><span>Só oferta garimpada uma a uma — zero corrente, zero conversa</span></li><li><svg viewBox='0 0 24 24' width='17' height='17' fill='none' stroke='#7fe0ae' stroke-width='3' aria-hidden='true'><path d='M20 6L9 17l-5-5'/></svg><span>Cupom e erro de preço avisados assim que aparecem</span></li><li><svg viewBox='0 0 24 24' width='17' height='17' fill='none' stroke='#7fe0ae' stroke-width='3' aria-hidden='true'><path d='M20 6L9 17l-5-5'/></svg><span>Sair leva 2 toques, sem “tem certeza?” infinito</span></li></ul></section>
-  <section class='faq' aria-label='Perguntas frequentes'><h2>Perguntas rápidas</h2><details><summary>É grátis mesmo?</summary><p>100%. Você nunca paga nada pra estar no grupo e o preço das lojas é o mesmo de sempre.</p></details><details><summary>Vou receber spam?</summary><p>Não. Só admins publicam no grupo e ninguém te chama no privado. É oferta o dia todo e mais nada.</p></details><details><summary>De onde vêm as ofertas?</summary><p>A gente garimpa as promoções da Amazon, Mercado Livre e Shopee o dia inteiro e publica no grupo só as que valem a pena — com link direto pra loja oficial.</p></details><details><summary>E se eu quiser sair?</summary><p>Abre o grupo &gt; toca no nome &gt; “Sair do grupo”. Dois toques e pronto, sem pegadinha.</p></details></section>
-  <footer>
-    <div class="socials"></div>
-    <p class="disc">Preços e estoques mudam rápido — confira sempre o
-    valor final na loja antes de comprar.</p>
-    <p class='disc'>Como Associado da Amazon, recebo por compras qualificadas.</p><p class='disc'>Participo do programa de afiliados do Mercado Livre e recebo comissão por compras feitas pelos meus links.</p><p class='disc'>Participo do programa de afiliados da Shopee e recebo comissão por compras feitas pelos meus links.</p>
-    <p class="optout"><button type="button" class="optbtn" id="optout">Não medir minhas visitas</button>
-    <span id="optout-ok" hidden>Pronto: as visitas deste navegador não são mais medidas.</span></p>
-  </footer>
-</main>
-<div class='sticky' id='sticky' hidden><a class='cta hero' href='https://chat.whatsapp.com/KBWdEaYU294KPgMiqqzUcG' data-dest='wa_group' data-url='https://chat.whatsapp.com/KBWdEaYU294KPgMiqqzUcG'><svg viewBox='0 0 24 24' fill='#fff' width='20' height='20'><path d='M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.2 4.79 1.2 5.46 0 9.91-4.45 9.91-9.9C21.95 6.45 17.5 2 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.8-.23-.09-.39-.13-.56.12-.17.25-.64.8-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z'/></svg><span>ENTRAR NO GRUPO GRÁTIS</span></a></div>
-<script>
-(function(){
-var API="https://link.garimpodasofertas.com.br";var EP=API+"/api/landing/event";var SUP="landing";var KID="lv_id";var KOPT="lv_optout";var ATR="data-dest";
-function fora(){try{if(navigator.globalPrivacyControl===true){return true;}}catch(e){}try{return localStorage.getItem(KOPT)==="1";}catch(e){return false;}}
-window.garimpoForaDaMedicao=fora;
-window.garimpoSairDaMedicao=function(){try{localStorage.setItem(KOPT,"1");localStorage.removeItem(KID);}catch(e){}};
-function vid(){var v="";try{v=localStorage.getItem(KID)||"";if(!/^[a-z0-9]{8,64}$/.test(v)){v=(window.crypto&&crypto.randomUUID)?crypto.randomUUID().replace(/-/g,""):(Math.random().toString(36).slice(2)+Date.now().toString(36));localStorage.setItem(KID,v);}}catch(e){v="";}return v;}
-function origem(){try{return document.referrer?new URL(document.referrer).origin:"";}catch(e){return "";}}
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Garimpo das Ofertas</title><meta name="description" content="Ofertas e cupons da Amazon, Shopee, KaBuM e Mercado Livre, com preço, loja e condição no aviso. Escolha onde quer receber."><meta property="og:type" content="website"><meta property="og:title" content="Garimpo das Ofertas"><meta property="og:description" content="Ofertas e cupons da Amazon, Shopee, KaBuM e Mercado Livre, com preço, loja e condição no aviso. Escolha onde quer receber."><meta property="og:url" content="https://garimpodasofertas.com.br/"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="Garimpo das Ofertas"><meta property="og:image" content="https://garimpodasofertas.com.br/banner.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Garimpo das Ofertas"><meta name="twitter:description" content="Ofertas e cupons da Amazon, Shopee, KaBuM e Mercado Livre, com preço, loja e condição no aviso. Escolha onde quer receber."><meta name="twitter:image" content="https://garimpodasofertas.com.br/banner.jpg"><meta name="theme-color" content="#0b141a"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=&#x27;http://www.w3.org/2000/svg&#x27; viewBox=&#x27;0 0 100 100&#x27;%3E%3Ctext y=&#x27;.92em&#x27; font-size=&#x27;88&#x27;%3E%F0%9F%94%A5%3C/text%3E%3C/svg%3E"><meta name="facebook-domain-verification" content="l1bl096prmnj6yoz0bjkbixl7ysqqd"><meta name="garimpo-landing" content="54bd7f5fb9c6"><style>*{box-sizing:border-box;margin:0;padding:0}body{font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Ubuntu,sans-serif;background:#f6f7f9;color:#14181d;display:flex;justify-content:center;padding:18px 16px 110px;min-height:100vh}.wrap{width:100%;max-width:480px}a:focus-visible,summary:focus-visible{outline:3px solid #7cc6ff;outline-offset:2px;border-radius:8px}.selo{text-align:center}.selo span{display:inline-block;background:#e8f8ef;border:1px solid #bfe9d0;color:#14753f;font-size:12px;font-weight:700;padding:5px 13px;border-radius:20px}h1{font-size:25px;line-height:1.22;font-weight:800;margin:14px 0 8px;text-align:center}.sub{font-size:15px;color:#5d6873;text-align:center;margin:0 6px 16px}.cta{display:flex;align-items:center;justify-content:center;gap:11px;text-decoration:none;border-radius:14px;padding:15px 16px;font-weight:800;text-align:center}.cta svg{flex:0 0 auto}.hero{background:#25d366;color:#04170d;font-size:17px;box-shadow:0 6px 26px rgba(37,211,102,.28)}.hero small{display:block;font-size:12.5px;color:#0b3f24;margin-top:2px}.hub{margin-top:12px;color:#fff;box-shadow:0 2px 8px rgba(0,0,0,.12)}.hub-telegram{background:#229ed9}.hub-youtube{background:#e02020}.hub-x{background:#111}.hub-whatsapp{background:#25d366;color:#04170d}.hub-site{background:#3b4652}.prova{text-align:center;font-size:13px;color:#14753f;font-weight:600;margin:16px 4px 0}ul{list-style:none}.bens{margin:22px 0 0}.bens li{display:flex;gap:10px;font-size:14.5px;padding:6px 0}.bens li::before{content:'\2713';color:#14753f;font-weight:800}h2{font-size:16.5px;margin:20px 0 10px}details{border:1px solid #e3e6ea;border-radius:12px;background:#fff;margin-bottom:8px}summary{padding:12px 14px;font-weight:700;font-size:14.5px;cursor:pointer}details p{padding:0 14px 13px;color:#5d6873;font-size:14px}footer{text-align:center;margin-top:26px;border-top:1px solid #e3e6ea;padding-top:14px}.disc,.sair{font-size:12px;color:#6b7a85;margin:10px 6px 6px}.sair button{background:transparent;border:1px solid #e3e6ea;color:#5d6873;font-size:12px;font-weight:600;padding:6px 11px;border-radius:9px;cursor:pointer}.fixo{position:fixed;left:0;right:0;bottom:0;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.94);border-top:1px solid #e3e6ea}.fixo .cta{max-width:480px;margin:0 auto}</style></head><body><main class="wrap"><div class="selo"><span>Comunidade gratuita</span></div><h1>Garimpo das Ofertas</h1><p class="sub">Ofertas e cupons da Amazon, Shopee, KaBuM e Mercado Livre, com preço, loja e condição no aviso. Escolha onde quer receber.</p><a class="cta hero" href="https://link.garimpodasofertas.com.br/g/geral-wa" data-dest="wa_group" id="principal"><svg viewBox="0 0 24 24" fill="#fff" width="20" height="20" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.2 4.79 1.2 5.46 0 9.91-4.45 9.91-9.9C21.95 6.45 17.5 2 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.8-.23-.09-.39-.13-.56.12-.17.25-.64.8-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg><span>ENTRAR NO GRUPO DO WHATSAPP<small>Grátis · Sem spam · Sai quando quiser</small></span></a><a class="cta hub hub-telegram" href="https://link.garimpodasofertas.com.br/g/geral" data-dest="tg_group"><svg viewBox="0 0 24 24" fill="#fff" width="20" height="20" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg><span>ENTRAR NO GRUPO DO TELEGRAM</span></a><p class="prova">Ofertas e cupons publicados todos os dias.</p><section class="bens"><ul><li>Só oferta e cupom — zero corrente, zero conversa</li><li>Cupom avisado com o código e a condição escrita</li><li>Sair leva 2 toques, sem “tem certeza?” infinito</li></ul></section><section><h2>Perguntas rápidas</h2><details><summary>É grátis mesmo?</summary><p>100%. Você nunca paga nada pra estar no grupo e o preço das lojas é o mesmo de sempre.</p></details><details><summary>Vou receber spam?</summary><p>Não. Só admins publicam no grupo e ninguém te chama no privado. É oferta o dia todo e mais nada.</p></details><details><summary>De onde vêm as ofertas?</summary><p>A gente acompanha as promoções da Amazon, Shopee, KaBuM e Mercado Livre o dia inteiro e publica no grupo com preço, loja e condição — com link direto pra loja oficial.</p></details><details><summary>E se eu quiser sair?</summary><p>Abre o grupo &gt; toca no nome &gt; “Sair do grupo”. Dois toques e pronto, sem pegadinha.</p></details></section><footer><p class="disc">Preços e estoques mudam rápido — confira sempre o valor final na loja antes de comprar.</p><p class="disc">Como Associado da Amazon, recebo por compras qualificadas.</p><p class="disc">Participo do programa de afiliados do Mercado Livre e recebo comissão por compras feitas pelos meus links.</p><p class="disc">Participo do programa de afiliados da Shopee e recebo comissão por compras feitas pelos meus links.</p><p class="disc">Participo do programa de afiliados da KaBuM! e recebo comissão por compras feitas pelos meus links.</p><p class="disc">Responsável: Garimpo das Ofertas · morpheulolzinho@gmail.com · <a href="privacidade.html">Privacidade</a></p><p class="sair"><button type="button" id="sair">Não medir minhas visitas</button><span id="saiu" hidden>Pronto: as visitas deste navegador não são mais medidas.</span></p></footer></main><div class="fixo" id="fixo" hidden><a class="cta hero" href="https://link.garimpodasofertas.com.br/g/geral-wa" data-dest="wa_group"><svg viewBox="0 0 24 24" fill="#fff" width="20" height="20" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.2 4.79 1.2 5.46 0 9.91-4.45 9.91-9.9C21.95 6.45 17.5 2 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.8-.23-.09-.39-.13-.56.12-.17.25-.64.8-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg><span>ENTRAR NO GRUPO GRÁTIS</span></a></div><script>(function(){
+var EP="https://link.garimpodasofertas.com.br/api/landing/event",KID="lv_id",KOPT="lv_optout";
+function fora(){try{if(navigator.globalPrivacyControl===true){return true;}}catch(e){}
+try{return localStorage.getItem(KOPT)==="1";}catch(e){return false;}}
+function vid(){var v="";try{v=localStorage.getItem(KID)||"";if(!/^[a-z0-9]{8,64}$/.test(v)){
+v=(window.crypto&&crypto.randomUUID)?crypto.randomUUID().replace(/-/g,""):
+(Math.random().toString(36).slice(2)+Date.now().toString(36));localStorage.setItem(KID,v);}}
+catch(e){v="";}return v;}
+function origem(){try{return document.referrer?new URL(document.referrer).origin:"";}
+catch(e){return "";}}
 function qp(n){try{return new URL(location.href).searchParams.get(n);}catch(e){return null;}}
-function track(tipo,dest){if(fora()){return;}try{var s=JSON.stringify({"slug":SUP,"event_type":tipo,"destination":(dest||null),"visitor_id":vid(),"referrer":origem(),"utm_source":qp("utm_source"),"utm_medium":qp("utm_medium"),"utm_campaign":qp("utm_campaign")});if(navigator.sendBeacon){navigator.sendBeacon(EP,new Blob([s],{type:"text/plain;charset=UTF-8"}));}else{fetch(EP,{method:"POST",body:s,mode:"no-cors",keepalive:true});}}catch(e){}}
-window.garimpoTrack=track;
-track("view",null);
-document.querySelectorAll("["+ATR+"]").forEach(function(b){b.addEventListener("click",function(){track("click",b.getAttribute(ATR));});});
-})();
-</script>
-<script>
-(function(){
-  // opt-out: o botao chama o dono (visitante.snippet_beacon, acima)
-  var ob=document.getElementById("optout"),ok=document.getElementById("optout-ok");
-  function fora(){ob.hidden=true;if(ok){ok.hidden=false;}}
-  if(ob){
-    try{if(window.garimpoForaDaMedicao&&window.garimpoForaDaMedicao()){fora();}}catch(e){}
-    ob.addEventListener("click",function(){
-      try{if(window.garimpoSairDaMedicao){window.garimpoSairDaMedicao();}}catch(e){}
-      fora();
-    });
-  }
-  // timer honesto: -1 = ate a meia-noite local; >0 = fixo (legado)
-  var tmode=0;
-  var tEl=document.getElementById("t");
-  if(tEl&&tmode!==0){
-    function left(){
-      if(tmode>0){return tmode--;}
-      var n=new Date(),m=new Date(n);m.setHours(24,0,0,0);
-      return Math.max(0,Math.floor((m-n)/1000));
-    }
-    function tick(){var s=left(),
-      h=String(Math.floor(s/3600)).padStart(2,"0"),
-      mi=String(Math.floor(s%3600/60)).padStart(2,"0"),
-      se=String(s%60).padStart(2,"0");
-      tEl.textContent=h+":"+mi+":"+se;}
-    tick();setInterval(tick,1000);
-  }
-  // sticky CTA: aparece quando o heroi sai da viewport
-  var hero=document.getElementById("heroCta"),st=document.getElementById("sticky");
-  if(hero&&st&&"IntersectionObserver" in window){
-    new IntersectionObserver(function(en){
-      st.hidden=en[0].isIntersecting;
-    },{threshold:0}).observe(hero);
-  }
-  // toast honesto: reprisa ofertas de EXEMPLO (sem nome falso)
-  var toasts=[];
-  if(toasts.length){var tt=document.getElementById("toast"),ti=0,pops=0;
-    var tint=setInterval(function(){
-      if(pops>=6){clearInterval(tint);return;}
-      tt.textContent="\uD83D\uDD25 "+toasts[ti%toasts.length];ti++;pops++;
-      tt.classList.add("show");
-      setTimeout(function(){tt.classList.remove("show")},3400);
-    },11000);
-  }
-})();
-</script>
-</body></html>
+function medir(tipo,dest){if(fora()){return;}try{var s=JSON.stringify({slug:"landing",
+event_type:tipo,destination:dest,visitor_id:vid(),referrer:origem(),utm_source:qp("utm_source"),
+utm_medium:qp("utm_medium"),utm_campaign:qp("utm_campaign")});
+if(navigator.sendBeacon){navigator.sendBeacon(EP,new Blob([s],{type:"text/plain;charset=UTF-8"}));}
+else{fetch(EP,{method:"POST",body:s,mode:"no-cors",keepalive:true});}}catch(e){}}
+medir("view",null);
+document.querySelectorAll("[data-dest]").forEach(function(b){b.addEventListener("click",
+function(){medir("click",b.getAttribute("data-dest"));});});
+var bt=document.getElementById("sair"),ok=document.getElementById("saiu");
+function saiu(){bt.hidden=true;ok.hidden=false;}
+if(fora()){saiu();}
+bt.addEventListener("click",function(){try{localStorage.setItem(KOPT,"1");
+localStorage.removeItem(KID);}catch(e){}saiu();});
+var h=document.getElementById("principal"),f=document.getElementById("fixo");
+if(h&&f&&"IntersectionObserver" in window){new IntersectionObserver(function(en){
+f.hidden=en[0].isIntersecting;}).observe(h);}
+})();</script></body></html>
